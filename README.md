@@ -3,7 +3,7 @@
 **Full-Stack & AI Engineer** based in Singapore.  
 Building production LLM agent systems, hybrid RAG pipelines, and cloud-native web applications.
 
-- **Portfolio:** [noahtan.dev](https://github.com/NoahTan915) *(웹사이트 배포 후 실제 도메인으로 교체)*
+- **Portfolio:** [noahtan.dev](https://github.com/NoahTan915)
 - **Email:** [noahtan915@gmail.com](mailto:noahtan915@gmail.com)
 - **Focus:** Multi-Agent Systems · Hybrid Vector Search · Distributed Backend & DevOps
 
