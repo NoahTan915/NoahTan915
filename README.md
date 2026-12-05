@@ -1,36 +1,60 @@
+<!-- 1. 상단 3D 웨이브 그라데이션 배너 -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:7aa2f7&height=170&section=header&text=Noah%20Tan&fontSize=42&fontColor=ffffff&desc=Full-Stack%20%26%20AI%20Engineer%20%7C%20Remote-First&descSize=16" width="100%"/>
-  <p><img src="https://skillicons.dev/icons?i=py,fastapi,ts,nextjs,react,tailwind,docker,git&theme=dark" /></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1f6feb,100:00f2fe&height=210&section=header&text=Noah%20Tan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%26%20AI%20Systems%20Engineer&descAlignY=60&descSize=18" width="100%" />
+
+  <!-- 2. 실시간 동적 타이핑 타이틀 -->
+  <a href="https://github.com/NoahTan915">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=780&lines=Architecting+Stateful+Multi-Agent+Workflows+(LangGraph);Building+Verifiable+RAG+Pipelines+(FastAPI+%2B+FAISS);Shipping+End-to-End+AI+Interfaces+(Next.js+%2B+TypeScript);Remote-First+%26+Async-Friendly+Engineering" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <!-- 3. 연락처 & 소셜 배지 -->
   <p>
-    <a href="mailto:noahtan915@gmail.com"><img src="https://img.shields.io/badge/Email-noahtan915%40gmail.com-7aa2f7?style=for-the-badge&logo=gmail&logoColor=black"/></a>
-    <a href="https://github.com/NoahTan915"><img src="https://img.shields.io/badge/GitHub-NoahTan915-1a1b26?style=for-the-badge&logo=github&logoColor=white"/></a>
+    <a href="mailto:noahtan915@gmail.com">
+      <img src="https://img.shields.io/badge/Email-noahtan915%40gmail.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/NoahTan915">
+      <img src="https://img.shields.io/badge/GitHub-NoahTan915-21262d?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-10B981?style=for-the-badge" alt="Status" />
+  </p>
+
+  <!-- 4. 핵심 기술 스택 아이콘 -->
+  <p>
+    <img src="https://skillicons.dev/icons?i=py,fastapi,ts,nextjs,react,tailwind,docker,git,github,linux&perline=10&theme=dark" alt="Tech Stack" />
   </p>
 </div>
 
-### 🧩 Core Architecture
-<table>
-  <tr>
-    <td width="50%" valign="top"><h4>🤖 Stateful Multi-Agent Graphs</h4>Designing deterministic agent workflows using <b>LangGraph</b>, standardized agent protocols, and multi-tenant isolation.</td>
-    <td width="50%" valign="top"><h4>📚 Verifiable RAG Pipelines</h4>Building high-throughput <b>FastAPI</b> retrieval servers, <b>FAISS</b> vector indexing, and <b>Next.js</b> inline citation UIs.</td>
-  </tr>
-</table>
+---
 
-### 🚀 Pinned Systems
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/NoahTan915/fastapi-langgraph-agent-protocol"><b>fastapi-langgraph-agent-protocol</b></a><br/><sub><code>Python</code> • <code>FastAPI</code> • <code>LangGraph</code></sub><br/>Standardized agent communication protocol over FastAPI for interoperable multi-agent workflows.</td>
-    <td width="50%" valign="top"><a href="https://github.com/NoahTan915/fullstack-langgraph-office-copilot"><b>fullstack-langgraph-office-copilot</b></a><br/><sub><code>TypeScript</code> • <code>LangGraph</code> • <code>Full-Stack</code></sub><br/>Workplace productivity copilot pairing a reactive frontend with stateful LangGraph automation.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/NoahTan915/multitenant-langgraph-sales-agent"><b>multitenant-langgraph-sales-agent</b></a><br/><sub><code>Python</code> • <code>LangGraph</code> • <code>Multi-Tenancy</code></sub><br/>Autonomous enterprise sales agent featuring tenant isolation and lead qualification pipelines.</td>
-    <td width="50%" valign="top"><a href="https://github.com/NoahTan915/nextjs-rag-source-chat-ui"><b>nextjs-rag-source-chat-ui</b></a><br/><sub><code>TypeScript</code> • <code>Next.js</code> • <code>RAG UI</code></sub><br/>Streaming conversational UI built with Next.js featuring inline citation tracking and source highlighting.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/NoahTan915/rag-api-server"><b>rag-api-server</b></a><br/><sub><code>Python</code> • <code>FastAPI</code> • <code>Vector Search</code></sub><br/>Dedicated backend service for document ingestion, embedding generation, and low-latency retrieval.</td>
-    <td width="50%" valign="top"><a href="https://github.com/gyres/rag-chatbot"><b>gyres/rag-chatbot</b></a><br/><sub><code>Python</code> • <code>Docker</code> • <code>LangChain</code> • <code>FAISS</code></sub><br/>Dockerized RAG chatbot answering questions from PDF/TXT docs using OpenAI embeddings and FAISS.</td>
-  </tr>
-</table>
+### 🧠 End-to-End AI System Architecture
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=NoahTan915&theme=tokyonight&hide_border=true" />
-</div>
+> *"Beyond simple LLM API wrappers — I engineer deterministic state graphs, tenant-isolated agent protocols, and source-grounded RAG pipelines."*
+
+```mermaid
+flowchart LR
+    subgraph Frontend ["🖥️ Full-Stack AI Interface"]
+        UI["Next.js / TypeScript"]
+        SSE["Real-Time Token Streaming (SSE)"]
+        CIT["Inline Source Citations"]
+    end
+
+    subgraph Orchestration ["🤖 Agent & RAG Engine (Python)"]
+        API["FastAPI Gateway"]
+        LG["LangGraph Stateful Agents"]
+        MT["Multi-Tenant Isolation"]
+    end
+
+    subgraph Knowledge ["📚 Vector & Data Layer"]
+        EMB["OpenAI Embeddings"]
+        VEC["FAISS Vector Index"]
+        DOC["PDF / TXT Ingestion"]
+    end
+
+    UI <-->|Streaming| API
+    API <--> LG
+    LG <--> MT
+    LG <--> VEC
+    DOC --> EMB --> VEC
+    VEC -.->|Grounded Context| CIT
