@@ -61,11 +61,25 @@ All projects below are directly linked to my pinned repositories and demonstrate
 
 ---
 
+### ⚡ Engineering Highlights & Architecture
+
+- **Agentic Workflows:** Designing deterministic, stateful multi-agent graphs using `LangGraph` with human-in-the-loop and tool-calling patterns.
+- **Production RAG Pipelines:** Building hybrid search, semantic chunking, and source-grounded citation systems using `FAISS` and `OpenAI Embeddings`.
+- **Full-Stack AI Delivery:** Streaming token responses via `FastAPI` (SSE/WebSockets) to type-safe `Next.js` & `TypeScript` frontends.
+
+---
+
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=NoahTan915&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoahTan915&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/NoahTan915">
+    <img src="https://streak-stats.demolab.com?user=NoahTan915&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </a>
+  <br/>
+  <a href="https://github.com/NoahTan915">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NoahTan915&theme=tokyonight" alt="Top Languages" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NoahTan915&theme=tokyonight&utcOffset=8" alt="Productive Time" />
+  </a>
 </div>
 
 ---
