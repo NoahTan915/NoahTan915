@@ -85,7 +85,33 @@
 
 ---
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NoahTan915&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NoahTan915&theme=tokyonight&utcOffset=8" />
-</div>
+### 🧠 End-to-End AI System Architecture
+
+> *"Beyond simple LLM API wrappers — I engineer deterministic state graphs, tenant-isolated agent protocols, and source-grounded RAG pipelines."*
+
+```mermaid
+flowchart LR
+    subgraph Frontend ["🖥️ Full-Stack AI Interface"]
+        UI["Next.js / TypeScript"]
+        SSE["Real-Time Token Streaming (SSE)"]
+        CIT["Inline Source Citations"]
+    end
+
+    subgraph Orchestration ["🤖 Agent & RAG Engine (Python)"]
+        API["FastAPI Gateway"]
+        LG["LangGraph Stateful Agents"]
+        MT["Multi-Tenant Isolation"]
+    end
+
+    subgraph Knowledge ["📚 Vector & Data Layer"]
+        EMB["OpenAI Embeddings"]
+        VEC["FAISS Vector Index"]
+        DOC["PDF / TXT Ingestion"]
+    end
+
+    UI <-->|Streaming| API
+    API <--> LG
+    LG <--> MT
+    LG <--> VEC
+    DOC --> EMB --> VEC
+    VEC -.->|Grounded Context| CIT
