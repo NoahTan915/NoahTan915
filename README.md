@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi there 👋 I'm Noah Tan <h1>
+  <h1>Hi there 👋 I'm Noah Tan<h1>
   <p><b>Full-Stack & AI Developer</b> • Building Production Multi-Agent Systems & Verifiable RAG Applications</p>
   
   <p>
