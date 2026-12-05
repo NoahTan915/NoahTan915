@@ -1,37 +1,75 @@
-# Noah Tan
+<div align="center">
+  <h1>Hi there, I'm Noah Tan 👋</h1>
+  <h3>Full-Stack & AI Engineer | Architecting Production Multi-Agent Systems & RAG Pipelines</h3>
+  <p>
+    <i>Building end-to-end AI-powered web applications from scalable FastAPI backends to responsive Next.js interfaces.</i><br/>
+    <b>🌍 Remote-First & Async-Friendly</b>
+  </p>
 
-**Full-Stack & AI Engineer** based in Singapore.  
-Building production LLM agent systems, hybrid RAG pipelines, and cloud-native web applications.
-
-- **Portfolio:** [noahtan.dev](https://github.com/NoahTan915)
-- **Email:** [noahtan915@gmail.com](mailto:noahtan915@gmail.com)
-- **Focus:** Multi-Agent Systems · Hybrid Vector Search · Distributed Backend & DevOps
-
----
-
-### Selected Projects
-
-#### AI Agents & Full-Stack Applications
-- **[fastapi-langgraph-agent-api](https://github.com/NoahTan915/fastapi-langgraph-agent-api)** — Stateful multi-agent orchestration API with conditional routing, tool calling, and structured outputs built on FastAPI and LangGraph.
-- **[nextjs-ai-agent-chat-ui](https://github.com/NoahTan915/nextjs-ai-agent-chat-ui)** — Real-time streaming AI workspace interface built with Next.js, TypeScript, and Server-Sent Events.
-- **[langgraph-remote-workspace-assistant](https://github.com/NoahTan915/langgraph-remote-workspace-assistant)** — Async remote collaboration copilot automating email triage, calendar scheduling, and document Q&A.
-
-#### Retrieval & Vector Infrastructure
-- **[pgvector-hybrid-rag-api](https://github.com/NoahTan915/pgvector-hybrid-rag-api)** — Hybrid retrieval engine combining dense vector embeddings (`pgvector`) with lexical search and cross-encoder reranking.
-- **[nextjs-rag-source-chat-ui](https://github.com/NoahTan915/nextjs-rag-source-chat-ui)** — Citation-grounded document Q&A interface with inline source attribution and chunk preview.
-- **[qdrant-hybrid-rag-assistant](https://github.com/NoahTan915/qdrant-hybrid-rag-assistant)** — High-throughput semantic retrieval service backed by Qdrant and FastAPI.
-
-#### Cloud, CI/CD & Production Infrastructure
-- **[terraform-fastapi-ai-deploy](https://github.com/NoahTan915/terraform-fastapi-ai-deploy)** — Infrastructure-as-Code provisioning with Terraform and automated deployment pipeline for LLM services on Google Cloud Run.
-- **[fastapi-docker-cicd-pipeline](https://github.com/NoahTan915/fastapi-docker-cicd-pipeline)** — Multi-stage Docker build, GitHub Actions CI/CD, container registry publishing, and Prometheus/Sentry observability template.
-- **[k8s-fastapi-ai-deployment](https://github.com/NoahTan915/k8s-fastapi-ai-deployment)** — Kubernetes deployment manifests (Deployment, HPA, Ingress) for scalable AI model and agent serving.
+  <p>
+    <a href="mailto:noahtan915@gmail.com">
+      <img src="https://img.shields.io/badge/Email-noahtan915%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/NoahTan915">
+      <img src="https://img.shields.io/badge/GitHub-NoahTan915-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
 
 ---
 
-### Core Stack
+### 👨‍💻 About Me
 
-- **Languages:** Python, TypeScript, SQL, HCL (Terraform)
-- **Backend & AI:** FastAPI, LangGraph, LangChain, Pydantic, LiteLLM, Whisper
-- **Frontend:** Next.js, React, Tailwind CSS
-- **Data & Search:** PostgreSQL (`pgvector`), Qdrant, ChromaDB, Redis
-- **Infrastructure:** Docker, Kubernetes, Terraform, GitHub Actions, Google Cloud Run
+I bridge the gap between **complex LLM orchestration** and **intuitive user experiences**. Rather than treating AI as a simple API wrapper, I specialize in stateful agent workflows, multi-tenant architectures, and verifiable Retrieval-Augmented Generation (RAG) systems integrated into modern full-stack applications.
+
+- 🔭 **Core Focus:** Stateful AI Agents (LangGraph), High-Throughput Inference APIs (FastAPI), and Interactive AI UIs (Next.js / TypeScript).
+- 🏗️ **Engineering Philosophy:** Clean architecture, deterministic agent state management, source-grounded AI responses, and containerized deployment.
+- 🤝 **Work Style:** Experienced in remote-first, asynchronous engineering workflows with strong documentation and ownership.
+
+---
+
+### 🛠️ Tech Stack & Core Competencies
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **AI & Agent Orchestration** | `LangGraph` `LangChain` `OpenAI API` `RAG` `FAISS` `Agent Protocols` `Multi-Tenant AI` |
+| **Backend & API Engineering** | `Python` `FastAPI` `REST / Streaming APIs` `Asynchronous Processing` |
+| **Frontend & Full-Stack** | `TypeScript` `Next.js` `React` `Tailwind CSS` `Server-Sent Events (SSE)` |
+| **DevOps & Infrastructure** | `Docker` `Git` `CI/CD` `Cloud Deployment` |
+
+---
+
+### 🚀 Featured Engineering Projects
+
+All projects below are directly linked to my pinned repositories and demonstrate end-to-end capabilities across agentic workflows, RAG infrastructure, and full-stack interfaces:
+
+#### 1. Multi-Agent Systems & Enterprise Workflows
+* **[fastapi-langgraph-agent-protocol](https://github.com/NoahTan915/fastapi-langgraph-agent-protocol)** `Python` `FastAPI` `LangGraph`
+  * Implements standardized agent communication protocols over FastAPI, enabling structured, interoperable, and stateful multi-agent execution.
+* **[multitenant-langgraph-sales-agent](https://github.com/NoahTan915/multitenant-langgraph-sales-agent)** `Python` `LangGraph` `Multi-Tenancy`
+  * Enterprise-ready autonomous sales agent designed with tenant isolation, stateful conversation memory, and automated lead qualification pipelines.
+* **[fullstack-langgraph-office-copilot](https://github.com/NoahTan915/fullstack-langgraph-office-copilot)** `TypeScript` `LangGraph` `Full-Stack`
+  * End-to-end workplace productivity copilot pairing a reactive TypeScript frontend with stateful LangGraph workflows for task automation.
+
+#### 2. Retrieval-Augmented Generation (RAG) & Document Intelligence
+* **[nextjs-rag-source-chat-ui](https://github.com/NoahTan915/nextjs-rag-source-chat-ui)** `TypeScript` `Next.js` `RAG UI`
+  * Modern, streaming conversational interface built with Next.js featuring inline citation tracking and verifiable document source highlighting.
+* **[rag-api-server](https://github.com/NoahTan915/rag-api-server)** `Python` `FastAPI` `Vector Search`
+  * Dedicated backend service engineered for high-efficiency document ingestion, chunking, embedding generation, and low-latency semantic retrieval.
+* **[gyres/rag-chatbot](https://github.com/gyres/rag-chatbot)** `Python` `Docker` `FastAPI` `LangChain` `FAISS`
+  * Containerized RAG application powered by OpenAI embeddings and FAISS vector indexing to deliver accurate Q&A over custom PDF and TXT knowledge bases.
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=NoahTan915&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoahTan915&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+<div align="center">
+  <i>Always open to discussing Full-Stack & AI Engineering roles, system architecture, or collaborative builds.</i>
+</div>
