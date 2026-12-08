@@ -40,12 +40,11 @@ Fun Fact: <br>
 <br>
 
 
-🌍 Based in: Penang, Malaysia <br>
-✉️ Contact: codewithsomesh@gmail.com <br>
-🔗 LinkedIn: [linkedin.com/in/Somesh](https://www.linkedin.com/in/someshwar-rao-929050249/) <br>
+🌍 Based in: Singapore <br>
+✉️ Contact: noahtan915@gmail.com <br>
 🧠 Currently exploring: Agentic AI systems, Advanced System Architecture, Web3 & Blockchain Development <br>
 🤝 Open to: Full-Stack & AI Engineering opportunities & collaborations on innovative projects <br>
-💖 Beyond coding: Cafe Hopping, Anime, Webtoons & Movies <br>
+💖 Beyond coding: Pc games, table tennis <br>
 
 
 
@@ -67,7 +66,3 @@ AI Technologies
 
 System & Architecture
 <p align="left"> <img src="https://img.shields.io/badge/Microservices-14b8a6?style=for-the-badge" height="28" alt="Microservices" /> <img src="https://img.shields.io/badge/REST_APIs-14b8a6?style=for-the-badge" height="28" alt="REST APIs" /> <img src="https://img.shields.io/badge/WebSockets-14b8a6?style=for-the-badge" height="28" alt="WebSockets" /> </p> <br>
-
-
-My GitHub Stats <br>
-<a href="http://www.github.com/CodeWithSomesh"><img src="https://github-readme-streak-stats.herokuapp.com/?user=CodeWithSomesh&stroke=ffffff&background=1c1917&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
