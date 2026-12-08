@@ -1,10 +1,18 @@
-Hi, I'm Someshwar Rao ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
+Hi, I'm Noah Tan ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 =====================================================================================================================================
 
 Fullstack AI Developer 🧑‍💻
 ----------------------------------------------------
 
-💻 I'm a passionate full-stack developer with 2+ years of hands-on experience building scalable, high-performance web, mobile, and AI applications — with a strong focus on React, TypeScript, Next.js, and Flutter, plus an agentic AI stack (LangChain, LangGraph, FastAPI, Gemini). My broader tech stack includes Angular, NodeJS, ExpressJS, C#, Java, Spring Boot, PostgreSQL, MongoDB, Firebase, Supabase, Redis, and Docker. I specialize in creating seamless user experiences with modern frontend frameworks backed by robust, production-ready backend and AI architectures.
+💻 Full-Stack & AI Developer with a strong foundation in software engineering and formal education
+from Singapore Polytechnic, backed by 5 years of professional experience working in the
+Singapore-based technology industry. Experienced in designing, developing, and deploying end-toend web applications and production-ready AI solutions. Proficient in frontend development,
+backend API engineering, database integration, and Large Language Model (LLM) integration.
+Skilled in building responsive user interfaces, scalable backend systems, and AI-powered workflows
+that deliver reliable, secure, and user-focused software solutions. Combines practical software
+engineering expertise with AI integration capabilities to develop and maintain high quality
+applications.
+
 
 🛠️ On the frontend, I've worked extensively with Angular, React and Next.js across production projects, hackathons, and internships — building everything from real-time tactical dashboards to AI-powered onboarding flows and voice agents. I'm comfortable with TypeScript across the full stack, and I care deeply about clean component architecture, performance, and accessibility.
 
@@ -63,5 +71,3 @@ System & Architecture
 
 My GitHub Stats <br>
 <a href="http://www.github.com/CodeWithSomesh"><img src="https://github-readme-streak-stats.herokuapp.com/?user=CodeWithSomesh&stroke=ffffff&background=1c1917&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/CodeWithSomesh" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithSomesh&langs_count=10&title_color=14b8a6&text_color=ffffff&icon_color=ec4899&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
