@@ -1,117 +1,332 @@
- <div align="center">
+&#x20;\<div align="center">
 
-# Hi there, I'm Noah Tan 👋
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:050510,30:171044,65:4325A8,100:087EFF&height=240&section=header&text=NOAH%20TAN&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENGINEER&descSize=17&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050510,30:171044,65:4325A8,100:087EFF\&height=240\&section=header\&text=NOAH%20TAN\&fontSize=75\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%20ENGINEER\&descSize=17\&descAlignY=58\&animation=fadeIn)"/>
 
-### Full-Stack Developer | AI Engineer | Creative Problem Solver
+\<br/>
 
-I build modern web applications, intelligent AI solutions, and software that makes a difference.
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=700&color=7C9CFF&center=true&vCenter=true&width=750&lines=Hey+there%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2500\&pause=700\&color=7C9CFF\&center=true\&vCenter=true\&width=750\&lines=Hey+there%2C+I)'m+Noah+Tan+%F0%9F%91%8B;Building+the+Future+with+Code+%F0%9F%9A%80;Full-Stack+%26+AI+Developer+%F0%9F%A4%96;Turning+Ideas+Into+Real+Products+%E2%9C%A8" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-NoahTan915-181717?style=for-the-badge&logo=github)](https://github.com/NoahTan915)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:noahtan915@gmail.com)
+\<br/>\<br/>
 
-</div>
+### ✦ BUILDING DIGITAL EXPERIENCES THAT MATTER ✦
 
----
+\<br/>
 
-## 👨‍💻 About Me
 
-- 🚀 I'm a Full-Stack & AI Developer.
-- 💻 I enjoy building scalable web applications and intelligent software.
-- 🤖 Interested in Artificial Intelligence and automation.
-- 🌐 Passionate about SaaS, cloud infrastructure, and real-time systems.
-- 🌍 Remote-first and async-friendly.
-- 🎯 My goal is to turn creative ideas into useful products.
+\
 
----
 
-## 🛠️ Tech Stack
+\<br/>
 
-**Languages**
+\<img src="[https://komarev.com/ghpvc/?username=NoahTan915&style=for-the-badge&color=7C3AED&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=NoahTan915\&style=for-the-badge\&color=7C3AED\&label=PROFILE+VISITORS)"/>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
-
-**Backend & Infrastructure**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+\</div>
 
 ---
 
-## 🚀 Featured Projects
+## 💫 ABOUT ME
 
-| Project | Description | Language |
-|---|---|---|
-| [🎨 SketchRoom Pro](https://github.com/NoahTan915/SketchRoom-Pro) | Real-time collaborative drawing platform | TypeScript |
-| [⚡ SprintBoard Sync](https://github.com/NoahTan915/SprintBoard-Sync) | Collaborative Kanban project management SaaS | TypeScript |
-| [☁️ OrgLaunch Cloud](https://github.com/NoahTan915/OrgLaunch-Cloud) | Enterprise organization and cloud management | TypeScript |
-| [📋 TaskPulse Workspace](https://github.com/NoahTan915/TaskPulse-Workspace) | Modern Kanban task management application | TypeScript |
-| [🧠 DocuVision AI](https://github.com/NoahTan915/DocuVision-AI) | AI-powered multimodal document intelligence | Python |
-| [📚 StreamDoc Q&A](https://github.com/NoahTan915/StreamDoc-Q-A) | AI-powered document knowledge-base search | TypeScript |
+\<img align="right" width="270" src="[https://github-readme-stats.vercel.app/api?username=NoahTan915&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=58A6FF](https://github-readme-stats.vercel.app/api?username=NoahTan915\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=9B8CFF\&icon_color=58A6FF)"/>
 
-<div align="center">
+Hey! I'm **Noah Tan**, a developer passionate about creating powerful web applications and intelligent software.
 
-[![Explore Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/NoahTan915?tab=repositories)
+I love combining creativity, engineering, and AI to build products that solve real-world problems.
 
-</div>
+- 🚀 Full-Stack & AI Developer
+- 🤖 Exploring intelligent AI applications
+- 🌐 Building modern web experiences
+- ⚡ Interested in real-time systems
+- ☁️ Exploring cloud infrastructure and SaaS
+- 🌍 Remote-first & async-friendly
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NoahTan915&show_icons=true&theme=github_dark&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoahTan915&layout=compact&theme=github_dark&hide_border=true" />
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=NoahTan915&theme=github-dark-blue&hide_border=true" />
-
-</div>
+\<br clear="right"/>
 
 ---
 
-## 🌱 Currently Learning & Exploring
+## 🧠 MY DEVELOPER TOOLKIT
 
-- Artificial Intelligence and intelligent applications
-- Scalable backend architecture
-- Real-time collaboration technologies
-- Cloud infrastructure and SaaS development
-- Better software engineering practices
+\<div align="center">
+
+### 💻 Programming Languages
+
+\<img src="[https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark](https://skillicons.dev/icons?i=ts,js,python,html,css\&theme=dark)" />
+
+### 🎨 Frontend Development
+
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind\&theme=dark)" />
+
+### ⚙️ Backend & Database
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,postgres,redis&theme=dark](https://skillicons.dev/icons?i=nodejs,postgres,redis\&theme=dark)" />
+
+### ☁️ Tools & Infrastructure
+
+\<img src="[https://skillicons.dev/icons?i=docker,cloudflare,git,github,vscode,vercel&theme=dark](https://skillicons.dev/icons?i=docker,cloudflare,git,github,vscode,vercel\&theme=dark)" />
+
+\</div>
 
 ---
 
-## 💡 Developer Philosophy
+## 🚀 FEATURED PROJECTS
 
-> "Great software starts with curiosity and becomes reality through engineering."
+\<div align="center">
 
-I believe in continuous learning, clean architecture, creative problem-solving, and building products that people genuinely enjoy using.
+### ⚡ TURNING IDEAS INTO REAL PRODUCTS
+
+*Explore what I've been building.*
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+\<div align="center">
+
+### 🎨 SketchRoom Pro
+
+**REAL-TIME COLLABORATION**
+
+\</div>
+
+A collaborative drawing platform where teams can create, edit, and revisit visual diagrams together.
+
+- ✏️ Collaborative drawing
+- 🔄 Persistent board states
+- 👥 Shared workspaces
+
+**Stack:** TypeScript
+
+\<div align="center">
+
+
+
+\</div>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<div align="center">
+
+### ⚡ SprintBoard Sync
+
+**PROJECT MANAGEMENT SaaS**
+
+\</div>
+
+A team productivity platform with modern Kanban workflows and live task synchronization.
+
+- 📋 Drag-and-drop boards
+- 🔐 Workspace isolation
+- ⚡ Real-time task updates
+
+**Stack:** TypeScript · Redis · PostgreSQL
+
+\<div align="center">
+
+
+
+\</div>
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%" valign="top">
+
+\<div align="center">
+
+### ☁️ OrgLaunch Cloud
+
+**ENTERPRISE CLOUD PLATFORM**
+
+\</div>
+
+An organization management dashboard with automated provisioning and secure cloud file management.
+
+- 🏢 Organization provisioning
+- 🔒 Secure signed URLs
+- 💳 Stripe subscriptions
+
+**Stack:** TypeScript · Cloudflare R2
+
+\<div align="center">
+
+
+
+\</div>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<div align="center">
+
+### 📋 TaskPulse Workspace
+
+**SMART TASK MANAGEMENT**
+
+\</div>
+
+A responsive Kanban task tracker designed for smooth and productive everyday workflows.
+
+- 📌 Kanban task management
+- ⚡ Optimistic UI updates
+- 🗄️ PostgreSQL integration
+
+**Stack:** TypeScript · Next.js
+
+\<div align="center">
+
+
+
+\</div>
+
+\</td> \</tr>
+
+\<tr> \<td width="50%" valign="top">
+
+\<div align="center">
+
+### 🧠 DocuVision AI
+
+**MULTIMODAL AI INTELLIGENCE**
+
+\</div>
+
+An intelligent document platform that extracts and understands information from PDFs and images.
+
+- 📄 Document extraction
+- 🔎 Vector database indexing
+- 🤖 AI-powered answers
+
+**Stack:** Python · AI
+
+\<div align="center">
+
+
+
+\</div>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<div align="center">
+
+### 📚 StreamDoc Q&A
+
+**AI KNOWLEDGE ENGINE**
+
+\</div>
+
+An intelligent knowledge-base search platform that processes PDFs and streams AI-generated answers.
+
+- 📚 PDF processing
+- 🧩 Customizable chunking
+- 💬 Streaming AI responses
+
+**Stack:** TypeScript · AI
+
+\<div align="center">
+
+
+
+\</div>
+
+\</td>
+\</tr>
+\</table>
+
+\<div align="center">
+
+\<br/>
+
+
+
+\</div>
 
 ---
 
-## 🤝 Let's Connect!
+## 📊 GITHUB PERFORMANCE
 
-I'm always interested in interesting ideas, challenging projects, and opportunities to collaborate.
+\<div align="center">
 
-<div align="center">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=NoahTan915&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=58A6FF](https://github-readme-stats.vercel.app/api?username=NoahTan915\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=9B8CFF\&icon_color=58A6FF)"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-NoahTan915-181717?style=for-the-badge&logo=github)](https://github.com/NoahTan915)
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NoahTan915&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9B8CFF](https://github-readme-stats.vercel.app/api/top-langs/?username=NoahTan915\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=9B8CFF)"/>
 
-[![Email](https://img.shields.io/badge/Email-noahtan915%40gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:noahtan915@gmail.com)
+\<br/>\<br/>
 
-<br/>
+\<img width="80%" src="[https://streak-stats.demolab.com?user=NoahTan915&theme=tokyonight&hide_border=true&background=0D1117&ring=9B8CFF&fire=58A6FF&currStreakLabel=9B8CFF](https://streak-stats.demolab.com?user=NoahTan915\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=9B8CFF\&fire=58A6FF\&currStreakLabel=9B8CFF)"/>
 
-⭐ Thanks for visiting my profile!
+\</div>
 
-</div>
+---
+
+## 🟩 MY CONTRIBUTION GRAPH
+
+\<div align="center">
+
+\<img src="[https://ghchart.rshah.org/7C3AED/NoahTan915](https://ghchart.rshah.org/7C3AED/NoahTan915)" width="100%" alt="GitHub contribution graph"/>
+
+\</div>
+
+---
+
+## 🔭 CURRENTLY EXPLORING
+
+\<div align="center">
+
+|           🔥 AREA          | 🎯 FOCUS                       |
+| :------------------------: | :----------------------------- |
+| 🤖 Artificial Intelligence | Intelligent applications       |
+|    ⚡ Backend Engineering   | Scalable architecture          |
+|     🌐 Web Development     | Modern application experiences |
+|     ☁️ Cloud Technology    | SaaS and infrastructure        |
+|    🔄 Real-Time Systems    | Collaborative experiences      |
+
+\</div>
+
+---
+
+## 💭 MY PHILOSOPHY
+
+\<div align="center">
+
+### "DREAM BIG. BUILD SMART. NEVER STOP CREATING."
+
+\<br/>
+
+💡 Curiosity creates ideas.
+
+⚙️ Engineering makes them real.
+
+🚀 Persistence makes them better.
+
+\<br/>
+
+\</div>
+
+---
+
+## 🤝 LET'S CONNECT
+
+\<div align="center">
+
+### HAVE AN IDEA? LET'S BUILD IT TOGETHER.
+
+I'm always excited about interesting technology, ambitious projects, and meaningful collaborations.
+
+\<br/>
+
+\
+
+
+\<br/>
+
+**THANK YOU FOR VISITING MY PROFILE!** 💜
+
+\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:087EFF,40:4325A8,75:171044,100:050510&height=150&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:087EFF,40:4325A8,75:171044,100:050510\&height=150\&section=footer)"/>
+
+\</div>
