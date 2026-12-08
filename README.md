@@ -1,10 +1,9 @@
-I enjoy turning complex ideas into useful digital products.
+## 01. / WHO I`m
+Hi there, I'm Noah Tan 👋
 
-My work focuses on the intersection of full-stack engineering, intelligent applications, and thoughtful product design.
+Full-Stack Developer | AI Engineer | Creative Problem Solver
 
-I care about how software works, how it feels to use, and how it can evolve as it grows.
-
----
+I build modern web applications, intelligent AI solutions, and software that makes a difference.
 
 ## 02. / WHAT I'M BUILDING
 
