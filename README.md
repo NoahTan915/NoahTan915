@@ -1,53 +1,3 @@
-```markdown
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05080F,40:102A43,100:0077FF&height=200&section=header&text=NOAH%20TAN&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20%2F%20AI%20%2F%20SOFTWARE%20ENGINEERING&descSize=15&descAlignY=60&animation=fadeIn"/>
-
-<br/>
-
-### I BUILD SOFTWARE THAT MAKES IDEAS REAL.
-
-Full-Stack Developer building web applications,
-AI-powered products, and collaborative systems.
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/NoahTan915)
-[![Repositories](https://img.shields.io/badge/Explore-Projects-0969DA?style=for-the-badge&logo=github)](https://github.com/NoahTan915?tab=repositories)
-[![Email](https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:noahtan915@gmail.com)
-
-</div>
-
----
-
-## 01. / INTRODUCTION
-
-```typescript
-const developer = {
-  name: "Noah Tan",
-  username: "NoahTan915",
-  title: "Full-Stack & AI Developer",
-
-  building: [
-    "Modern Web Applications",
-    "AI-Powered Software",
-    "Collaborative Platforms",
-    "Cloud-Based SaaS"
-  ],
-
-  interests: [
-    "Software Architecture",
-    "Artificial Intelligence",
-    "Real-Time Systems",
-    "Developer Experience"
-  ],
-
-  philosophy: "Build with purpose. Engineer with precision.",
-
-  workStyle: "Remote-first & Async-friendly"
-};
-```
-
 I enjoy turning complex ideas into useful digital products.
 
 My work focuses on the intersection of full-stack engineering, intelligent applications, and thoughtful product design.
@@ -298,4 +248,3 @@ Let's connect.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,50:102A43,100:05080F&height=120&section=footer"/>
 
 </div>
-```
