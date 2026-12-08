@@ -1,197 +1,117 @@
-## 1./ WHO I`m
-Hi there, I'm Noah Tan 👋
+ <div align="center">
 
-Full-Stack Developer | AI Engineer | Creative Problem Solver
+# Hi there, I'm Noah Tan 👋
+
+### Full-Stack Developer | AI Engineer | Creative Problem Solver
 
 I build modern web applications, intelligent AI solutions, and software that makes a difference.
 
-## 2./TECHNOLOGY
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python&theme=dark"/>
-
-<br/>
-
-**APPLICATION DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind&theme=dark"/>
-
-<br/>
-
-**DATA & INFRASTRUCTURE**
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,docker,cloudflare,git,github&theme=dark"/>
-
-
-## 3./WHAT I'M BUILDING
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ AI & Intelligence
-
-Building applications that make information easier to understand, search, and use.
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ Full-Stack Systems
-
-Developing complete applications with modern frontend and backend architecture.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ Real-Time Collaboration
-
-Creating shared workspaces and synchronized experiences.
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ SaaS & Cloud
-
-Exploring scalable platforms, cloud infrastructure, and subscription-based products.
-
-</td>
-</tr>
-</table>
-
----
-
-## 3./SELECTED PROJECTS
-
-Six projects. Six different engineering challenges.
-
-### 4./SKETCHROOM PRO
-
-**Collaborative Drawing Platform**
-
-A real-time collaborative drawing application that allows teams to save, revisit, and co-edit visual diagrams.
-
-- Persistent board states
-- Shared visual workspaces
-- Cross-session collaboration
-
-`TypeScript` `Collaboration` `Real-Time`
-
-[VIEW REPOSITORY →](https://github.com/NoahTan915/SketchRoom-Pro)
-
----
-
-### 5./SPRINTBOARD SYNC
-
-**Collaborative Project Management**
-
-A team project management SaaS featuring drag-and-drop Kanban boards, workspace isolation, and live task updates.
-
-- Drag-and-drop Kanban
-- Workspace isolation
-- Redis-powered live updates
-- PostgreSQL
-
-`TypeScript` `Redis` `PostgreSQL`
-
-[VIEW REPOSITORY →](https://github.com/NoahTan915/SprintBoard-Sync)
-
----
-
-### 6./ORGLAUNCH CLOUD
-
-**Enterprise Organization Platform**
-
-An organization management dashboard featuring automated provisioning, secure file uploads, and subscription management.
-
-- Automated organization provisioning
-- Cloudflare R2 signed URLs
-- Multi-language support
-- Stripe subscription management
-
-`TypeScript` `Cloudflare R2` `Stripe`
-
-[VIEW REPOSITORY →](https://github.com/NoahTan915/OrgLaunch-Cloud)
-
----
-
-### 7./TASKPULSE WORKSPACE
-
-**Modern Kanban Task Manager**
-
-A responsive task management platform built for smooth everyday project workflows.
-
-- Next.js App Router
-- PostgreSQL integration
-- Optimistic UI updates
-- Responsive workspace
-
-`TypeScript` `Next.js` `PostgreSQL`
-
-[VIEW REPOSITORY →](https://github.com/NoahTan915/TaskPulse-Workspace)
-
----
-
-
-### 8./DOCUVISION AI
-
-**Multimodal Document Intelligence**
-
-An AI-powered document platform that extracts text and embedded charts or images from uploaded PDFs.
-
-- PDF and image understanding
-- Vector database indexing
-- Intelligent document retrieval
-- AI-powered question answering
-
-`Python` `AI` `Vector Search`
-
-[VIEW REPOSITORY →](https://github.com/NoahTan915/DocuVision-AI)
-
----
-
-### 9./STREAMDOC Q&A
-
-**AI Knowledge-Base Search**
-
-A knowledge-base search platform that processes PDFs and delivers contextual answers through token-by-token streaming.
-
-- Customizable chunking
-- Overlapping text segments
-- Document-specific search
-- Live AI responses
-
-`TypeScript` `AI` `Streaming`
-
-[VIEW REPOSITORY →](https://github.com/NoahTan915/StreamDoc-Q-A)
-
----
-
-<div align="center">
-
-<a href="https://github.com/NoahTan915?tab=repositories">
-
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-0077FF?style=for-the-badge&logo=github&logoColor=white"/>
-
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-NoahTan915-181717?style=for-the-badge&logo=github)](https://github.com/NoahTan915)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:noahtan915@gmail.com)
 
 </div>
 
 ---
 
+## 👨‍💻 About Me
 
+- 🚀 I'm a Full-Stack & AI Developer.
+- 💻 I enjoy building scalable web applications and intelligent software.
+- 🤖 Interested in Artificial Intelligence and automation.
+- 🌐 Passionate about SaaS, cloud infrastructure, and real-time systems.
+- 🌍 Remote-first and async-friendly.
+- 🎯 My goal is to turn creative ideas into useful products.
 
-<br/>
+---
 
-**DEVELOPMENT ENVIRONMENT**
+## 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=vscode,vercel&theme=dark"/>
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
+
+**Backend & Infrastructure**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Language |
+|---|---|---|
+| [🎨 SketchRoom Pro](https://github.com/NoahTan915/SketchRoom-Pro) | Real-time collaborative drawing platform | TypeScript |
+| [⚡ SprintBoard Sync](https://github.com/NoahTan915/SprintBoard-Sync) | Collaborative Kanban project management SaaS | TypeScript |
+| [☁️ OrgLaunch Cloud](https://github.com/NoahTan915/OrgLaunch-Cloud) | Enterprise organization and cloud management | TypeScript |
+| [📋 TaskPulse Workspace](https://github.com/NoahTan915/TaskPulse-Workspace) | Modern Kanban task management application | TypeScript |
+| [🧠 DocuVision AI](https://github.com/NoahTan915/DocuVision-AI) | AI-powered multimodal document intelligence | Python |
+| [📚 StreamDoc Q&A](https://github.com/NoahTan915/StreamDoc-Q-A) | AI-powered document knowledge-base search | TypeScript |
+
+<div align="center">
+
+[![Explore Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/NoahTan915?tab=repositories)
 
 </div>
 
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NoahTan915&show_icons=true&theme=github_dark&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoahTan915&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=NoahTan915&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## 🌱 Currently Learning & Exploring
+
+- Artificial Intelligence and intelligent applications
+- Scalable backend architecture
+- Real-time collaboration technologies
+- Cloud infrastructure and SaaS development
+- Better software engineering practices
+
+---
+
+## 💡 Developer Philosophy
+
+> "Great software starts with curiosity and becomes reality through engineering."
+
+I believe in continuous learning, clean architecture, creative problem-solving, and building products that people genuinely enjoy using.
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in interesting ideas, challenging projects, and opportunities to collaborate.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-NoahTan915-181717?style=for-the-badge&logo=github)](https://github.com/NoahTan915)
+
+[![Email](https://img.shields.io/badge/Email-noahtan915%40gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:noahtan915@gmail.com)
+
+<br/>
+
+⭐ Thanks for visiting my profile!
 
 </div>
