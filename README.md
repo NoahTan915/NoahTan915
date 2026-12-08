@@ -1,71 +1,65 @@
-
-<div align="center">
-
 # Hi, I'm Noah Tan 👋
 
-### Full-Stack AI Developer
+## Fullstack AI Developer 🧑‍💻
 
-Building intelligent applications from frontend to AI-powered backend.
+💻 I'm a Full-Stack AI Developer passionate about building modern web applications and intelligent software solutions. I enjoy working across the entire development stack — from creating responsive frontend experiences to developing backend systems and integrating AI-powered features.
 
-[GitHub](https://github.com/NoahTan915) · [Projects](https://github.com/NoahTan915?tab=repositories)
+🛠️ I focus on building scalable applications with modern technologies, clean architecture, and practical solutions. I enjoy turning ideas into functional products through thoughtful engineering and continuous learning.
 
-</div>
+🤖 My interests include AI-powered applications, intelligent workflows, full-stack development, and building software that solves real-world problems.
 
----
+🌍 **Work Style:** Remote-first & Async-friendly
 
-## About Me
+🚀 **Featured Projects**
 
-I'm a Full-Stack AI Developer passionate about building modern applications powered by artificial intelligence.
-
-I enjoy transforming ideas into practical products by combining full-stack engineering with intelligent AI capabilities.
-
-- 💻 Building full-stack web applications
-- 🤖 Developing AI-powered products
-- 🔗 Integrating LLMs and intelligent workflows
-- ⚡ Designing scalable backend systems
-- 🚀 Turning ideas into real-world applications
-
-## Tech Stack
-
-**Frontend**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js)
-
-**Backend & AI**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/AI-8A2BE2?logo=openai&logoColor=white)
-
-**Database & Infrastructure**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+- 🎨 [SketchRoom-Pro](https://github.com/NoahTan915/SketchRoom-Pro)
+- 📋 [SprintBoard-Sync](https://github.com/NoahTan915/SprintBoard-Sync)
+- ☁️ [OrgLaunch-Cloud](https://github.com/NoahTan915/OrgLaunch-Cloud)
+- ⚡ [TaskPulse-Workspace](https://github.com/NoahTan915/TaskPulse-Workspace)
+- 🤖 [DocuVision-AI](https://github.com/NoahTan915/DocuVision-AI)
+- 🧠 [StreamDoc-Q-A](https://github.com/NoahTan915/StreamDoc-Q-A)
 
 ---
 
-## Featured Projects
+## 🌐 Connect With Me
 
-| Project | Description |
-|---|---|
-| [DocuVision AI](https://github.com/NoahTan915/DocuVision-AI) | AI-powered document intelligence |
-| [StreamDoc Q&A](https://github.com/NoahTan915/StreamDoc-Q-A) | Intelligent document search |
-| [SprintBoard Sync](https://github.com/NoahTan915/SprintBoard-Sync) | Real-time project management |
-| [OrgLaunch Cloud](https://github.com/NoahTan915/OrgLaunch-Cloud) | Cloud-based organization platform |
-| [SketchRoom Pro](https://github.com/NoahTan915/SketchRoom-Pro) | Collaborative drawing application |
-| [TaskPulse Workspace](https://github.com/NoahTan915/TaskPulse-Workspace) | Modern task management |
-
-[Explore All Repositories →](https://github.com/NoahTan915?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NoahTan915)
 
 ---
 
-<div align="center">
+## 💻 Languages & Tools
 
-**Full-Stack AI Developer**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-*Building intelligent software. Creating meaningful impact.*
+## ⚛️ Frameworks & Libraries
 
-</div>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+
+## 🗄️ Databases & Storage
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+## ☁️ Cloud & DevOps
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+## 🤖 AI Technologies
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+---
+
+## 📊 My GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NoahTan915&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NoahTan915&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+⭐️ *Building, learning, and creating with Full-Stack Development & AI.*
