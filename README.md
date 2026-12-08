@@ -1,13 +1,13 @@
 
 <div align="center">
 
-# Hi there, I'm Noah Tan 👋
+# Hi, I'm Noah Tan 👋
 
-**Full-Stack Developer · AI Engineer**
+### Full-Stack AI Developer
 
-I build modern web applications and AI-powered products.
+Building intelligent applications from frontend to AI-powered backend.
 
-[GitHub](https://github.com/NoahTan915) · [Repositories](https://github.com/NoahTan915?tab=repositories) · [Email](mailto:noahtan915@gmail.com)
+[GitHub](https://github.com/NoahTan915) · [Projects](https://github.com/NoahTan915?tab=repositories)
 
 </div>
 
@@ -15,29 +15,35 @@ I build modern web applications and AI-powered products.
 
 ## About Me
 
-I'm a developer passionate about building useful software and solving real-world problems.
+I'm a Full-Stack AI Developer passionate about building modern applications powered by artificial intelligence.
 
-- 💻 Full-Stack Web Development
-- 🤖 AI-Powered Applications
-- ⚡ Real-Time Systems
-- ☁️ SaaS & Cloud Infrastructure
-- 🌍 Remote-first & Async-friendly
+I enjoy transforming ideas into practical products by combining full-stack engineering with intelligent AI capabilities.
+
+- 💻 Building full-stack web applications
+- 🤖 Developing AI-powered products
+- 🔗 Integrating LLMs and intelligent workflows
+- ⚡ Designing scalable backend systems
+- 🚀 Turning ideas into real-world applications
 
 ## Tech Stack
 
-**Languages**
+**Frontend**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js)
 
-**Frameworks & Tools**
+**Backend & AI**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/AI-8A2BE2?logo=openai&logoColor=white)
+
+**Database & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ---
 
@@ -45,33 +51,21 @@ I'm a developer passionate about building useful software and solving real-world
 
 | Project | Description |
 |---|---|
-| [SketchRoom Pro](https://github.com/NoahTan915/SketchRoom-Pro) | Real-time collaborative drawing |
-| [SprintBoard Sync](https://github.com/NoahTan915/SprintBoard-Sync) | Collaborative Kanban management |
-| [OrgLaunch Cloud](https://github.com/NoahTan915/OrgLaunch-Cloud) | Cloud organization management |
+| [DocuVision AI](https://github.com/NoahTan915/DocuVision-AI) | AI-powered document intelligence |
+| [StreamDoc Q&A](https://github.com/NoahTan915/StreamDoc-Q-A) | Intelligent document search |
+| [SprintBoard Sync](https://github.com/NoahTan915/SprintBoard-Sync) | Real-time project management |
+| [OrgLaunch Cloud](https://github.com/NoahTan915/OrgLaunch-Cloud) | Cloud-based organization platform |
+| [SketchRoom Pro](https://github.com/NoahTan915/SketchRoom-Pro) | Collaborative drawing application |
 | [TaskPulse Workspace](https://github.com/NoahTan915/TaskPulse-Workspace) | Modern task management |
-| [DocuVision AI](https://github.com/NoahTan915/DocuVision-AI) | Multimodal document intelligence |
-| [StreamDoc Q&A](https://github.com/NoahTan915/StreamDoc-Q-A) | AI-powered document search |
 
-[Explore all repositories →](https://github.com/NoahTan915?tab=repositories)
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=NoahTan915&show_icons=true&hide_border=true&theme=transparent"/>
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NoahTan915&layout=compact&hide_border=true&theme=transparent"/>
-
-</div>
+[Explore All Repositories →](https://github.com/NoahTan915?tab=repositories)
 
 ---
 
 <div align="center">
 
-**Thanks for visiting!**
+**Full-Stack AI Developer**
 
-*Building, learning, and improving every day.*
+*Building intelligent software. Creating meaningful impact.*
 
 </div>
