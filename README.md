@@ -1,32 +1,32 @@
-## 01. / WHO I`m
+## 1. / WHO I`m
 Hi there, I'm Noah Tan 👋
 
 Full-Stack Developer | AI Engineer | Creative Problem Solver
 
 I build modern web applications, intelligent AI solutions, and software that makes a difference.
----
 
-### 04 — TASKPULSE WORKSPACE
+## 2. / TECHNOLOGY
 
-**Modern Kanban Task Manager**
+<div align="center">
 
-A responsive task management platform built for smooth everyday project workflows.
+**LANGUAGES**
 
-- Next.js App Router
-- PostgreSQL integration
-- Optimistic UI updates
-- Responsive workspace
+<img src="https://skillicons.dev/icons?i=ts,js,python&theme=dark"/>
 
-`TypeScript` `Next.js` `PostgreSQL`
+<br/>
 
-[VIEW REPOSITORY →](https://github.com/NoahTan915/TaskPulse-Workspace)
+**APPLICATION DEVELOPMENT**
 
----
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind&theme=dark"/>
+
+<br/>
+
+**DATA & INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=postgres,redis,docker,cloudflare,git,github&theme=dark"/>
 
 
-
-
-## 02. / WHAT I'M BUILDING
+## 3. / WHAT I'M BUILDING
 
 <table>
 <tr>
@@ -65,11 +65,11 @@ Exploring scalable platforms, cloud infrastructure, and subscription-based produ
 
 ---
 
-## 03. / SELECTED PROJECTS
+## 3. / SELECTED PROJECTS
 
 Six projects. Six different engineering challenges.
 
-### 01 — SKETCHROOM PRO
+### 4. — SKETCHROOM PRO
 
 **Collaborative Drawing Platform**
 
@@ -85,7 +85,7 @@ A real-time collaborative drawing application that allows teams to save, revisit
 
 ---
 
-### 02 — SPRINTBOARD SYNC
+### 5. — SPRINTBOARD SYNC
 
 **Collaborative Project Management**
 
@@ -102,7 +102,7 @@ A team project management SaaS featuring drag-and-drop Kanban boards, workspace 
 
 ---
 
-### 03 — ORGLAUNCH CLOUD
+### 6. — ORGLAUNCH CLOUD
 
 **Enterprise Organization Platform**
 
@@ -117,9 +117,27 @@ An organization management dashboard featuring automated provisioning, secure fi
 
 [VIEW REPOSITORY →](https://github.com/NoahTan915/OrgLaunch-Cloud)
 
+---
+
+### 04 — TASKPULSE WORKSPACE
+
+**Modern Kanban Task Manager**
+
+A responsive task management platform built for smooth everyday project workflows.
+
+- Next.js App Router
+- PostgreSQL integration
+- Optimistic UI updates
+- Responsive workspace
+
+`TypeScript` `Next.js` `PostgreSQL`
+
+[VIEW REPOSITORY →](https://github.com/NoahTan915/TaskPulse-Workspace)
+
+---
 
 
-### 05 — DOCUVISION AI
+### 7. — DOCUVISION AI
 
 **Multimodal Document Intelligence**
 
@@ -136,7 +154,7 @@ An AI-powered document platform that extracts text and embedded charts or images
 
 ---
 
-### 06 — STREAMDOC Q&A
+### 8. — STREAMDOC Q&A
 
 **AI Knowledge-Base Search**
 
@@ -165,25 +183,7 @@ A knowledge-base search platform that processes PDFs and delivers contextual ans
 
 ---
 
-## 04. / TECHNOLOGY
 
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python&theme=dark"/>
-
-<br/>
-
-**APPLICATION DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind&theme=dark"/>
-
-<br/>
-
-**DATA & INFRASTRUCTURE**
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,docker,cloudflare,git,github&theme=dark"/>
 
 <br/>
 
