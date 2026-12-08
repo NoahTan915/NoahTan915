@@ -1,11 +1,11 @@
-## 1. / WHO I`m
+## 1./ WHO I`m
 Hi there, I'm Noah Tan 👋
 
 Full-Stack Developer | AI Engineer | Creative Problem Solver
 
 I build modern web applications, intelligent AI solutions, and software that makes a difference.
 
-## 2. / TECHNOLOGY
+## 2./TECHNOLOGY
 
 <div align="center">
 
@@ -26,7 +26,7 @@ I build modern web applications, intelligent AI solutions, and software that mak
 <img src="https://skillicons.dev/icons?i=postgres,redis,docker,cloudflare,git,github&theme=dark"/>
 
 
-## 3. / WHAT I'M BUILDING
+## 3./WHAT I'M BUILDING
 
 <table>
 <tr>
@@ -65,11 +65,11 @@ Exploring scalable platforms, cloud infrastructure, and subscription-based produ
 
 ---
 
-## 3. / SELECTED PROJECTS
+## 3./SELECTED PROJECTS
 
 Six projects. Six different engineering challenges.
 
-### 4. — SKETCHROOM PRO
+### 4./SKETCHROOM PRO
 
 **Collaborative Drawing Platform**
 
@@ -85,7 +85,7 @@ A real-time collaborative drawing application that allows teams to save, revisit
 
 ---
 
-### 5. — SPRINTBOARD SYNC
+### 5./SPRINTBOARD SYNC
 
 **Collaborative Project Management**
 
@@ -102,7 +102,7 @@ A team project management SaaS featuring drag-and-drop Kanban boards, workspace 
 
 ---
 
-### 6. — ORGLAUNCH CLOUD
+### 6./ORGLAUNCH CLOUD
 
 **Enterprise Organization Platform**
 
@@ -119,7 +119,7 @@ An organization management dashboard featuring automated provisioning, secure fi
 
 ---
 
-### 04 — TASKPULSE WORKSPACE
+### 7./TASKPULSE WORKSPACE
 
 **Modern Kanban Task Manager**
 
@@ -137,7 +137,7 @@ A responsive task management platform built for smooth everyday project workflow
 ---
 
 
-### 7. — DOCUVISION AI
+### 8./DOCUVISION AI
 
 **Multimodal Document Intelligence**
 
@@ -154,7 +154,7 @@ An AI-powered document platform that extracts text and embedded charts or images
 
 ---
 
-### 8. — STREAMDOC Q&A
+### 9./STREAMDOC Q&A
 
 **AI Knowledge-Base Search**
 
