@@ -4,6 +4,27 @@ Hi there, I'm Noah Tan 👋
 Full-Stack Developer | AI Engineer | Creative Problem Solver
 
 I build modern web applications, intelligent AI solutions, and software that makes a difference.
+---
+
+### 04 — TASKPULSE WORKSPACE
+
+**Modern Kanban Task Manager**
+
+A responsive task management platform built for smooth everyday project workflows.
+
+- Next.js App Router
+- PostgreSQL integration
+- Optimistic UI updates
+- Responsive workspace
+
+`TypeScript` `Next.js` `PostgreSQL`
+
+[VIEW REPOSITORY →](https://github.com/NoahTan915/TaskPulse-Workspace)
+
+---
+
+
+
 
 ## 02. / WHAT I'M BUILDING
 
@@ -96,24 +117,7 @@ An organization management dashboard featuring automated provisioning, secure fi
 
 [VIEW REPOSITORY →](https://github.com/NoahTan915/OrgLaunch-Cloud)
 
----
 
-### 04 — TASKPULSE WORKSPACE
-
-**Modern Kanban Task Manager**
-
-A responsive task management platform built for smooth everyday project workflows.
-
-- Next.js App Router
-- PostgreSQL integration
-- Optimistic UI updates
-- Responsive workspace
-
-`TypeScript` `Next.js` `PostgreSQL`
-
-[VIEW REPOSITORY →](https://github.com/NoahTan915/TaskPulse-Workspace)
-
----
 
 ### 05 — DOCUVISION AI
 
