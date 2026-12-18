@@ -15,7 +15,6 @@ applications.
 
 Fun Fact: <br>
 ✨ I love pushing myself out of my comfort zone through hackathons and challenging projects—because pressure makes diamonds, and that's how I grow as an engineer.
-
 <br>
 
 
