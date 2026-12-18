@@ -13,29 +13,8 @@ that deliver reliable, secure, and user-focused software solutions. Combines pra
 engineering expertise with AI integration capabilities to develop and maintain high quality
 applications.
 
-
-🛠️ On the frontend, I've worked extensively with Angular, React and Next.js across production projects, hackathons, and internships — building everything from real-time tactical dashboards to AI-powered onboarding flows and voice agents. I'm comfortable with TypeScript across the full stack, and I care deeply about clean component architecture, performance, and accessibility.
-
-🤖 I recently completed **Gamuda AI Academy (Cohort 6)**, a Fullstack AI Development program sponsored by Gamuda & Google Cloud, where I sharpened my agentic AI engineering skills — leading a team to **2nd Place** building **MERS-AI**, an AI-powered 999 emergency dispatch platform, and was selected as **Valedictorian** to deliver the graduation speech on behalf of all 48 cohort students.
-
-🎓 I graduated with First-Class Honours (77.7%) in BSc (Hons) Computing from INTI International College Penang, in collaboration with Coventry University, UK (January 2026). I also hold a Diploma in Computer Science from the same institution.
-
 Fun Fact: <br>
 ✨ I love pushing myself out of my comfort zone through hackathons and challenging projects—because pressure makes diamonds, and that's how I grow as an engineer.
-
-<br>
-
-🚀 Recent Highlights:
-* 🥈 **2nd Place & 🎓 Valedictorian** at Gamuda AI Academy Cohort 6: Led my team to build **MERS-AI**, an AI-powered 999 emergency dispatch platform, placing 2nd, and was selected to deliver the graduation speech representing all 48 cohort students
-* 🌏 **AI Engineering Intern at Valsea Singapore (April 2026 - May 2026)**: built a real-time voice agent demo for Coca-Cola Vietnam using WebSockets and a LangChain agent pipeline
-* 🧩 Top 42 Finalist - Deriv Hackathon 2026
-* 🥇 Top 30 Finalist - Cursor x Anthropic Hackathon 2025
-* 🎤 Best Presenter - INTI x Jabil Final Year Project Exhibition 2025
-* 🏅 Champion - Tech Ideation Challenge 2025
-* 🏆 Software Engineering Intern at Seagate Technology (Dec 2024 - Mar 2025): Optimized API services with C#, improved backend efficiency by 20%, enhanced Angular frontends, and worked with CI/CD pipelines and Kubernetes
-* 🌟 Top 3 Best Presenter - Seagate's Global Internship Program Review 2025
-* 🔥 Top 10 Finalist - UST Global Hackathon 2025
-
 
 <br>
 
