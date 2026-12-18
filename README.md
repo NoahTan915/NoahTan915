@@ -44,7 +44,7 @@ Fun Fact: <br>
 ✉️ Contact: noahtan915@gmail.com <br>
 🧠 Currently exploring: Agentic AI systems, Advanced System Architecture, Web3 & Blockchain Development <br>
 🤝 Open to: Full-Stack & AI Engineering opportunities & collaborations on innovative projects <br>
-💖 Beyond coding: Pc games, table tennis <br>
+💖 Beyond coding: PC games, Playing table tennis <br>
 
 
 
