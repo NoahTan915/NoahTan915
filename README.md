@@ -24,8 +24,6 @@ Fun Fact: <br>
 🤝 Open to: Full-Stack & AI Engineering opportunities & collaborations on innovative projects <br>
 💖 Beyond coding: PC games, Playing table tennis <br>
 
-
-
 <br>
 
 Socials
