@@ -17,7 +17,6 @@ Fun Fact: <br>
 ✨ I love pushing myself out of my comfort zone through hackathons and challenging projects—because pressure makes diamonds, and that's how I grow as an engineer.
 <br>
 
-
 🌍 Based in: Singapore <br>
 ✉️ Contact: noahtan915@gmail.com <br>
 🧠 Currently exploring: Agentic AI systems, Advanced System Architecture, Web3 & Blockchain Development <br>
