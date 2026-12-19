@@ -24,15 +24,12 @@ Fun Fact: <br>
 💖 Beyond coding: PC games, Playing table tennis <br>
 
 <br>
----
 
 ## 🐍 Contribution Activity
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
 </div>
-
----
 
 ### 💻 Languages & Tools
 
