@@ -95,8 +95,6 @@ Fun Fact: <br>
   </tr>
 </table>
 
-<br/>
-
 ### 🧰 Tools & Frameworks
 
 <table>
