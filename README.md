@@ -131,7 +131,6 @@ Fun Fact: <br>
     </td>
     <td align="center" width="110">
       <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" /><br/>
-      <b>Power BI</b>
     </td>
     <td align="center" width="110">
 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="48" height="48" alt="MySQL" />
